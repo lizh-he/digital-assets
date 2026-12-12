@@ -10,10 +10,10 @@
 | 目录 | 内容 |
 |---|---|
 | [prompts/](prompts/) | 元提示词与 Agent 系统提示词——把「怎么把经验加工成资产」这件事流程化 |
-| [cases/](cases/) | 脱敏后的实战案例，每个都含难点、决策、结果、适用边界 |
-| [materials/](materials/) | 脱敏规范、材料采集规范——把「不能暴露什么」写成规则 |
-| [assets/](assets/) | 对外模板：架构评审报告、性能排查清单等 |
-| [docs/](docs/) | 设计说明与架构演进记录 |
+| [cases/](cases/) | 6 个脱敏实战案例，每个都含难点、决策、结果、适用边界 |
+| [materials/](materials/) | 脱敏与合规速查——把「不能暴露什么」写成规则 |
+| [assets/](assets/) | 对外模板清单（正文待素材补齐） |
+| [docs/](docs/) | 设计说明与关键决策记录 |
 
 ## 核心约束
 
@@ -34,11 +34,11 @@
 ## 案例索引
 
 - [CASE-01 生产级 Agent 的告警口径治理](cases/CASE-01.md)
-- [CASE-02 跨系统审核链路的数据一致性](cases/CASE-02.md)
-- [CASE-03 多年迭代系统的重构与能力收口](cases/CASE-03.md)
-- [CASE-04 新业务线 0→1 的系统搭建](cases/CASE-04.md)
-- [CASE-05 模型评测与 Bad Case 闭环](cases/CASE-05.md)
-- [CASE-06 AI 落地需求的翻译与收敛](cases/CASE-06.md)
+- [CASE-02 Agent 稳定性与降级设计](cases/CASE-02.md)
+- [CASE-03 模型评测与 Bad Case 闭环](cases/CASE-03.md)
+- [CASE-04 遗留系统重构与能力收口](cases/CASE-04.md)
+- [CASE-05 跨系统审核链路的数据一致性](cases/CASE-05.md)
+- [CASE-06 新业务线 0→1 的系统搭建](cases/CASE-06.md)
 
 ## 加工流程
 
